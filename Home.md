@@ -2,4 +2,4 @@ Assignment 1 : Read data from a table of a website and convert/write the data fr
 
 Output : 
 
-![](C:\Users\setul\Desktop\Screenshot_1)
+
