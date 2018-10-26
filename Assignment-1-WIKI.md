@@ -10,7 +10,7 @@ Excel Output :
 
 Video Presentation :
 
-![S]()
+![S](https://github.com/NurSyahirah1296/STIW3035-Real-Time-Programming--Assignment-1/blob/master/Screenshot_3.png)
 
 References :
 
