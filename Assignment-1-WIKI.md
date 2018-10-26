@@ -1,6 +1,6 @@
 Assignment 1
 
-Output : 
+Output :
 
 Excel Output : 
 
