@@ -1,1 +1,1 @@
-Welcome to the STIW3035-Real-Time-Programming--Assignment-1 wiki!
+https://github.com/NurSyahirah1296/247881_STIW3054_A181_A1/wiki/Assignment-1-WIKI
