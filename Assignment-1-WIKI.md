@@ -6,8 +6,11 @@ Output :
 
 Excel Output : 
 
+![S](https://github.com/NurSyahirah1296/STIW3035-Real-Time-Programming--Assignment-1/blob/master/Screenshot_2.png)
 
 Video Presentation :
+
+![S]()
 
 References :
 
