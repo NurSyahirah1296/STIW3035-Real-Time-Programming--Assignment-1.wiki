@@ -14,9 +14,9 @@ Video Presentation :
 
 Jar : 
 
-POI
+POI : https://mvnrepository.com/artifact/org.apache.poi/poi/4.0.0
 
-Jsoup
+Jsoup : https://mvnrepository.com/artifact/org.jsoup/jsoup/1.8.3
 
 References :
 
