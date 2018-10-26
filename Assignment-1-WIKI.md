@@ -1,7 +1,7 @@
 Assignment 1
 
 Output :
-
+![S](C:\Users\setul\Desktop\Screenshot_1))
 Excel Output : 
 
 Video Presentation :
