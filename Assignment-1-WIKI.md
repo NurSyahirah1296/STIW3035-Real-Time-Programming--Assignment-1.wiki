@@ -1,8 +1,11 @@
 Assignment 1
 
 Output :
-![S](C:\Users\setul\Desktop\Screenshot_1))
+
+![S](https://github.com/NurSyahirah1296/STIW3035-Real-Time-Programming--Assignment-1/blob/master/Screenshot_1.png)
+
 Excel Output : 
+
 
 Video Presentation :
 
